@@ -1,0 +1,12 @@
+{
+    "ftbquests.gui.save_as_file": "Salvar como Arquivo",
+    "ftbquests.gui.saved_as_file": "Salvo como %s",
+    "ftbquests.reward_table.enable_loot_crate": "Caixa de Saque",
+    "ftbquests.reward_tables": "Tabelas de Recompensa",
+    "ftbquests.rewards": "§6↓ §nRecompensas§r §6↓",
+    "ftbquests.task.ftbquests.item.convert_tag": "Converter para item de marcador",
+    "ftbquests.task.ftbquests.item.match_nbt.tooltip": "Padrão: o item deve estar no marcador de item 'itemfilters:match_nbt'\nFalso: nunca verificar os dados NBT\nVerdadeiro: sempre verificar os dados NBT",
+    "ftbquests.task.ftbquests.item.weak_nbt_match.tooltip": "Falso: é necessário que os dados NBT correspondam por completo\nVerdadeiro: comparar apenas os campos NBT de nível superior\n   presentes no item de filtro",
+    "ftbquests.task.max_input": "Taxa de Entrada Máx.",
+    "ftbquests.tasks": "§a§nTarefas"
+}

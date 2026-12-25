@@ -1,0 +1,71 @@
+{
+    "item.endrem.old_eye": "§eOlho Antigo",
+    "item.endrem.old_eye.description": "§7§oLendas dizem que este olho já pertenceu a um dos grandes Vermes-da-Areia",
+
+    "item.endrem.rogue_eye": "§2Olho Exuberante",
+    "item.endrem.rogue_eye.description": "§7§oEle se contorce na sua mão... este item parece muito vivo... Talvez seja melhor pegar o herbicida...",
+
+    "item.endrem.nether_eye": "§4Olho Demoníaco",
+    "item.endrem.nether_eye.description": "§7§oEle foi usado por um demônio poderoso na batalha entre a Superfície e o Nether. Este artefato foi recuperado depois, quando um certo intruso arrogante invocou o tal demônio. Este item inspira coragem como você nunca sentiu antes...",
+
+    "item.endrem.cold_eye": "§9Olho Congelado",
+    "item.endrem.cold_eye.description": "§7§oO Olho Congelado é a posse mais valiosa de Frostmaw; muitos tentaram reivindicar este tesouro para si, muitos morreram.",
+
+    "item.endrem.magical_eye": "§7Olho Forjado",
+    "item.endrem.magical_eye.description": "§7§oSem este olho, o Ferrous Wroughtnaut não tem poder. Este item contém um poder antigo protegido com zelo por mais de um milênio pelo lendário Wroughtnaut!",
+
+    "item.endrem.black_eye": "§8Olho Negro",
+    "item.endrem.black_eye.description": "§7§oA tradição pirata diz que este item permite ao usuário dobrar o oceano à sua vontade... A honrada Capitã Cornelia partiu em busca desta relíquia há mais de um século... Nunca mais se ouviu falar dela...",
+
+    "item.endrem.lost_eye": "§4Olho Perdido",
+    "item.endrem.lost_eye.description": "§7§oConta-se que este item foi forjado por um ferreiro antigo, cujo nome se perdeu tragicamente no tempo; este artefato é uma das coisas mais belas que você já viu.",
+
+    "item.endrem.wither_eye": "§8Olho Mecânico",
+    "item.endrem.wither_eye.description": "§7§oTestemunhou destruição. Criado por uma civilização antiga desconhecida numa tentativa vã de domar o poder do Wither para seus próprios fins.",
+
+    "item.endrem.guardian_eye": "§eOlho Abençoado",
+    "item.endrem.guardian_eye.description": "§7§oAcredita-se que este olho concedeu a nossos ancestrais a Bênção do Sol, que lhes permitia conjurar poderosos feixes de luz contra os inimigos; ninguém sabe sua origem.",
+
+    "item.endrem.cursed_eye": "§cOlho Ardente",
+    "item.endrem.cursed_eye.description": "§7§oO Olho Ardente alimenta o Nether Gauntlet; este item contém um poder bruto imenso. Quem construiu esses autômatos de Netherita? E com que propósito? ",
+
+    "item.endrem.exotic_eye": "§9Olho Submerso",
+    "item.endrem.exotic_eye.description": "§7§oAqueles que seguiram este olho nunca mais foram vistos; rumores dizem que encontraram a grande cidade de Atlântida, ou se perderam tentando.",
+
+    "item.endrem.evil_eye": "§8Olho Maligno",
+    "item.endrem.evil_eye.description": "§7§oUm talismã profano que dizem proteger seu dono da má sorte. O Masquerader cobiçava este item por seu imenso poder mágico... e para garantir que suas festas fossem um grande sucesso!",
+
+    "item.endrem.undead_eye": "§8Olho de Lich",
+    "item.endrem.undead_eye.description": "§7§oA energia contida neste receptáculo é caótica por natureza, tornando-o profundamente instável. O Night Lich reside numa torre antiga nos confins mais frios da Superfície.",
+
+    "item.endrem.cryptic_eye": "§3Olho do Pescador",
+    "item.endrem.cryptic_eye.description": "§7§oDizem que o Olho do Pescador é um presente dado pelo próprio Netuno apenas ao melhor e maior pescador de toda a Superfície!!",
+
+    "item.endrem.corrupted_eye": "§8Olho Corrompido",
+    "item.endrem.corrupted_eye.description": "§7§oO olho de um rei ganancioso que desbotou em solidão; a lenda diz que trará fortuna infinita ao custo de miséria perpétua a seu dono.",
+
+    "item.endrem.witch_eye": "§bOlho de Alma",
+    "item.endrem.witch_eye.description": "§7§oO Rei-Deus Maledictus governava seus servos com crueldade. Ele acabou derrotado por um herói sem nome, que o baniu para dentro de uma lápide por toda a eternidade.",
+
+    "item.endrem.undead_soul": "§eAlma Eterna",
+
+    "advancements.main.rogue_eye.description": "Obtenha seu Primeiro Olho Exuberante",
+
+    "advancements.main.magical_eye.title": "Olho de Mil Metais",
+    "advancements.main.magical_eye.description": "Obtenha seu Primeiro Olho Forjado",
+
+    "advancements.main.wither_eye.description": "Obtenha seu Primeiro Olho Mecânico",
+
+    "advancements.main.guardian_eye.title": "Abençoado?",
+    "advancements.main.guardian_eye.description": "Obtenha seu Primeiro Olho Abençoado",
+
+    "advancements.main.cursed_eye.description": "Obtenha seu Primeiro Olho Ardente",
+
+    "advancements.main.witch_eye.title": "A Alma Interior",
+    "advancements.main.witch_eye.description": "Obtenha seu Primeiro Olho de Alma",
+
+    "advancements.main.evil_eye.title": "Uma Verdadeira 'Bênção'",
+
+    "advancements.main.exotic_eye.title": "Isto não é Atlântida..",
+    "advancements.main.exotic_eye.description": "Obtenha seu Primeiro Olho Exótico"
+}

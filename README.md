@@ -2,8 +2,8 @@
 
 Archivos que usa el **Actualizador de MC Eternal 2** para poner al día los perfiles de los jugadores del servidor sin volver a descargar el archivo maestro entero.
 
-- Versión del pack: **1.3.1** · serie **6** · 2026-12-26
-- Complementos: 662 (se descargan de CurseForge) · archivos de configuración: 4690
+- Versión del pack: **1.3.1** · serie **7** · 2026-12-26
+- Complementos: 661 (se descargan de CurseForge) · archivos de configuración: 4691
 
 `indice.firmado` está firmado (RSA-SHA256): el actualizador rechaza cualquier cambio que no venga firmado.
 

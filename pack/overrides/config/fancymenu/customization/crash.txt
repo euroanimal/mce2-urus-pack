@@ -59,7 +59,7 @@ element {
 }
 
 element {
-  source = BARRY IS DISPLEASED!
+  source = ¡BARRY ESTÁ DISGUSTADO!
   source_mode = direct
   shadow = true
   case_mode = upper

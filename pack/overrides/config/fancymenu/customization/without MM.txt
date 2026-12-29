@@ -128,7 +128,7 @@ element {
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  description = Join Our Discord!
+  description = ¡Únete a nuestro Discord!
   label = 
   navigatable = true
   widget_active_state_requirement_container_identifier = cceca9dd-f236-473c-ba89-40b3bcef3c6d-1738455765260
@@ -169,7 +169,7 @@ element {
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  description = Support Me On Patreon!%n%(Currently using Buymeacoffee!)
+  description = ¡Apóyame en Patreon!%n%(¡Ahora uso Buymeacoffee!)
   label = 
   navigatable = true
   widget_active_state_requirement_container_identifier = b96df537-b3a6-4950-b0bb-826f8f2356ce-1738455765260
@@ -357,7 +357,7 @@ element {
 
 element {
   interactable = true
-  source = MCE Theme by Arvid Rongedal <rainb>♫
+  source = Tema de MCE de Arvid Rongedal <rainb>♫
   source_mode = direct
   shadow = true
   scale = 1.0
@@ -407,7 +407,7 @@ element {
 
 element {
   interactable = true
-  source = Art by ArcanePigeon
+  source = Arte de ArcanePigeon
   source_mode = direct
   shadow = true
   scale = 1.0
@@ -456,7 +456,7 @@ element {
 
 element {
   interactable = true
-  source = &dMCE2 &dVersion &d1.3.1
+  source = &dMCE2 &dversión &d1.3.1
   source_mode = direct
   shadow = true
   scale = 1.0

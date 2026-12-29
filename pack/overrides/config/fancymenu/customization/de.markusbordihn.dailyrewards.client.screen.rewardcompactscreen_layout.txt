@@ -27,7 +27,7 @@ scroll_list_customization {
 }
 
 element {
-  source = <rainb>Adam Co. Loyalty Rewards Program
+  source = <rainb>Programa de fidelidad de Adam Co.
   source_mode = direct
   scale = 1.2
   shadow = true

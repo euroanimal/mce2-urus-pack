@@ -67,9 +67,9 @@ element {
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  hoverlabel = &7Normal Mode
+  hoverlabel = &7Modo normal
   clicksound = [source:local]/config/fancymenu/assets/orb.ogg
-  description = • Default MC Eternal 2%n%• Strongly Recommended%n%• Custom Recipes%n%• Harder Bosses%n%• Progression %n%• Find The 12 Legendary Eyes!%n%• Custom Content
+  description = • MC Eternal 2 por defecto%n%• Muy recomendado%n%• Recetas personalizadas%n%• Jefes más difíciles%n%• Progresión %n%• ¡Encuentra los 12 ojos legendarios!%n%• Contenido propio
   label = 
   navigatable = true
   widget_active_state_requirement_container_identifier = e82fae5c-bbb9-4061-baee-062bb31393be-1744038132076
@@ -109,9 +109,9 @@ element {
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  hoverlabel = &eEasy Mode
+  hoverlabel = &eModo fácil
   clicksound = [source:local]/config/fancymenu/assets/barry_squeak.wav
-  description = • Miminal Recipe Changes%n%• Easy Waystones %n%• Lower Monster Health and Damage %n%• Additional Claimed Chunks%n%• Craftable Legendary Eyes%n%• Optional Bosses%n%• Kitchen Sink Experience%n%
+  description = • Cambios mínimos en las recetas%n%• Piedras de viaje fáciles %n%• Menos vida y daño de los monstruos %n%• Más chunks reclamados%n%• Ojos legendarios fabricables%n%• Jefes opcionales%n%• Experiencia de todo un poco%n%
   label = 
   navigatable = true
   widget_active_state_requirement_container_identifier = e82fae5c-bbb9-4061-baee-062bb31393be-1744038132076
@@ -151,9 +151,9 @@ element {
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  hoverlabel = &4&l<shake>CHAOS MODE
+  hoverlabel = &4&l<shake>MODO CAOS
   clicksound = [source:local]/config/fancymenu/assets/warden.ogg
-  description = Coming Soon!
+  description = ¡Próximamente!
   label = 
   navigatable = true
   widget_active_state_requirement_container_identifier = e82fae5c-bbb9-4061-baee-062bb31393be-1744038132076
@@ -185,7 +185,7 @@ element {
 
 element {
   interactable = true
-  source = %n%&eEasy &eMode%n%&7Normal &7Mode %n%<shake>&4&lChaos <shake>&4&lMode%n%
+  source = %n%&eModo &efácil%n%&7Modo &7normal %n%<shake>&4&lModo <shake>&4&lcaos%n%
   source_mode = direct
   shadow = true
   scale = 0.6
@@ -241,7 +241,7 @@ element {
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  label = Main Menu
+  label = Menú principal
   navigatable = true
   widget_active_state_requirement_container_identifier = 94a03d82-0415-4e9c-9aee-ff80b89f09d3-1744043050716
   [loading_requirement_container_meta:94a03d82-0415-4e9c-9aee-ff80b89f09d3-1744043050716] = [groups:][instances:]

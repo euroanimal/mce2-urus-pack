@@ -68,7 +68,7 @@ element {
 }
 
 element {
-  source = &6&lTip:&r &fStruggling to load? Try assigning more RAM!
+  source = &6&lConsejo:&r &f¿Le cuesta cargar? ¡Prueba a asignarle más RAM!
   source_mode = direct
   scale = 1.0
   shadow = true
@@ -103,7 +103,7 @@ element {
 
 element {
   interactable = true
-  source = <rainb>Thank <rainb>you <rainb>for <rainb>playing <rainb>MCE
+  source = <rainb>¡Gracias <rainb>por <rainb>jugar <rainb>a <rainb>MCE!
   source_mode = direct
   shadow = true
   scale = 0.6

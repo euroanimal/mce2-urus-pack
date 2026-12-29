@@ -106,7 +106,7 @@ vanilla_button {
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  description = <rainb> <wave>The rats are building your world! Go make a hot drink while you wait!
+  description = <rainb> <wave>¡Las ratas están construyendo tu mundo! ¡Prepárate algo calentito mientras esperas!
   navigatable = true
   widget_active_state_requirement_container_identifier = 1029f711-52b9-42be-bc0e-3ccddba7364a-1739315380282
   [loading_requirement_container_meta:1029f711-52b9-42be-bc0e-3ccddba7364a-1739315380282] = [groups:][instances:]
